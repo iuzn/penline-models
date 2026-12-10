@@ -1,6 +1,97 @@
 {
  "models": [
   {
+   "model_id": "penline-font v7.0-fp16-harmonized",
+   "version": "7.0",
+   "label": "Model v7.0 · FamilyHarmonizerNet · glyphs v4.4 fp16 · weight v5.4-vardelta-v2",
+   "files": [
+    {
+     "path": "base/config.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/base.config.json.enc",
+     "size": 9083,
+     "sha256": "a12d0740d8516ac57954562a9a0fa08f19ac9c32f453c299d7915722c14af878"
+    },
+    {
+     "path": "base/direct-prompt.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/base.direct-prompt.json.enc",
+     "size": 39987,
+     "sha256": "c021b55086e59b44c320d33f7535e6d495485442563bf18bb166b961d205ac39"
+    },
+    {
+     "path": "base/l53.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/base.l53.safetensors.enc",
+     "size": 297895168,
+     "sha256": "1348c1aca0e885a16f17cb73d59661dc2e921b7995bed48d2ba2da7cac8533db"
+    },
+    {
+     "path": "base/prompt_lora.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/base.prompt_lora.safetensors.enc",
+     "size": 6893040,
+     "sha256": "a5daa3ef4aead768c6ae1e17bbc5be653afcbccb8c9c4b2942d2a37c9b3a40e0"
+    },
+    {
+     "path": "base/style_projector.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/base.style_projector.safetensors.enc",
+     "size": 3703336,
+     "sha256": "a6d13296b595baa3d9dc5f076e696edcd84463c57214a40468d5021712124056"
+    },
+    {
+     "path": "ver2/verifier.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/ver2.verifier.json.enc",
+     "size": 6792,
+     "sha256": "312f72b52686541cb91b216f3dbd045a5e89f82268b88355463faab0d98f0eba"
+    },
+    {
+     "path": "ver2/verifier.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/ver2.verifier.safetensors.enc",
+     "size": 14260520,
+     "sha256": "d7af01084f2d5bb72abadd2e2f27879a21e0c75479cfe3f7d47271748c8047dd"
+    },
+    {
+     "path": "ver4/verifier.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/ver4.verifier.json.enc",
+     "size": 3628,
+     "sha256": "d9744a10b1c284e54a420cf128b7c1e67302a2d551c6fe6116096ba59baba5b0"
+    },
+    {
+     "path": "ver4/verifier.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/ver4.verifier.safetensors.enc",
+     "size": 15067240,
+     "sha256": "9731cdb5c86cc6086bed0539b0ba818177550fa82a450b7c3644a8c6b98498b6"
+    },
+    {
+     "path": "ver4/generic-masks.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/ver4.generic-masks.json.enc",
+     "size": 82003,
+     "sha256": "484f82cfbcef0c14149094d7c7b6a456ce6428e3ff07575873518c4e48ae3fe0"
+    },
+    {
+     "path": "vardelta/config.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/vardelta.config.json.enc",
+     "size": 2302,
+     "sha256": "31a298efe4cea1e8741e33a13235ee2ab5a2ed740c60eda7637c9ba4f13d9db7"
+    },
+    {
+     "path": "vardelta/vardelta.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/vardelta.vardelta.safetensors.enc",
+     "size": 9801154,
+     "sha256": "35b0f6e9f2ff5db66927919c1c21d29cd5f3075f9e39168ddaa66c154f7e6fc9"
+    },
+    {
+     "path": "harmonizer/config.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/harmonizer.config.json.enc",
+     "size": 205,
+     "sha256": "015e6ec935d8fe30f5ac60dc531f508b129fdff99033887d818a767ffe54df9e"
+    },
+    {
+     "path": "harmonizer/harmonizer.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.0/harmonizer.harmonizer.safetensors.enc",
+     "size": 12570716,
+     "sha256": "302848b4965b53a15d212df3a7d6ecb2c2528020c4bd6306f29f169309ae9e57"
+    }
+   ]
+  },
+  {
    "model_id": "penline-font v6.2-fp16-familylock",
    "version": "6.2",
    "label": "Model v6.2 · glyphs v4.4 fp16 · weight v5.4-vardelta-v2",
