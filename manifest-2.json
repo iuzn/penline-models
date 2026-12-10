@@ -1,0 +1,107 @@
+{
+ "models": [
+  {
+   "model_id": "penline-font v7.6-fp16-foundry",
+   "version": "7.6",
+   "label": "Model v7.6 · Commercial Foundry · glyphs v4.4 fp16 · weight v5.4-vardelta-v2",
+   "files": [
+    {
+     "path": "base/config.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/base.config.json.enc",
+     "size": 9083,
+     "sha256": "a12d0740d8516ac57954562a9a0fa08f19ac9c32f453c299d7915722c14af878"
+    },
+    {
+     "path": "base/direct-prompt.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/base.direct-prompt.json.enc",
+     "size": 53693,
+     "sha256": "fbff4f891bb8a84d96cb63222459e54feea774d9793a77bd62d4c787fc2dcffb"
+    },
+    {
+     "path": "base/l53.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/base.l53.safetensors.enc",
+     "size": 297895168,
+     "sha256": "1348c1aca0e885a16f17cb73d59661dc2e921b7995bed48d2ba2da7cac8533db"
+    },
+    {
+     "path": "base/prompt_lora.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/base.prompt_lora.safetensors.enc",
+     "size": 13774464,
+     "sha256": "88161e571a2e59f206b3123cb22460e1e8f2fdc58354dc5511dd0059e27e106f"
+    },
+    {
+     "path": "base/style_projector.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/base.style_projector.safetensors.enc",
+     "size": 5832744,
+     "sha256": "b3ccd71fc7b60491830263bf445b534a575b8c85f8e6a51604d0d2e45035a755"
+    },
+    {
+     "path": "ver2/verifier.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/ver2.verifier.json.enc",
+     "size": 6792,
+     "sha256": "312f72b52686541cb91b216f3dbd045a5e89f82268b88355463faab0d98f0eba"
+    },
+    {
+     "path": "ver2/verifier.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/ver2.verifier.safetensors.enc",
+     "size": 14260520,
+     "sha256": "d7af01084f2d5bb72abadd2e2f27879a21e0c75479cfe3f7d47271748c8047dd"
+    },
+    {
+     "path": "ver4/verifier.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/ver4.verifier.json.enc",
+     "size": 3628,
+     "sha256": "d9744a10b1c284e54a420cf128b7c1e67302a2d551c6fe6116096ba59baba5b0"
+    },
+    {
+     "path": "ver4/verifier.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/ver4.verifier.safetensors.enc",
+     "size": 15067240,
+     "sha256": "9731cdb5c86cc6086bed0539b0ba818177550fa82a450b7c3644a8c6b98498b6"
+    },
+    {
+     "path": "ver4/generic-masks.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/ver4.generic-masks.json.enc",
+     "size": 82003,
+     "sha256": "484f82cfbcef0c14149094d7c7b6a456ce6428e3ff07575873518c4e48ae3fe0"
+    },
+    {
+     "path": "vardelta/config.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/vardelta.config.json.enc",
+     "size": 2302,
+     "sha256": "31a298efe4cea1e8741e33a13235ee2ab5a2ed740c60eda7637c9ba4f13d9db7"
+    },
+    {
+     "path": "vardelta/vardelta.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/vardelta.vardelta.safetensors.enc",
+     "size": 9801154,
+     "sha256": "35b0f6e9f2ff5db66927919c1c21d29cd5f3075f9e39168ddaa66c154f7e6fc9"
+    },
+    {
+     "path": "harmonizer/config.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/harmonizer.config.json.enc",
+     "size": 248,
+     "sha256": "b2b27388d006652b19f7e876c1191b1947814d69a2610fda6751a1674a39eb53"
+    },
+    {
+     "path": "harmonizer/harmonizer.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/harmonizer.harmonizer.safetensors.enc",
+     "size": 12639972,
+     "sha256": "ab7328bfea6e86e67d7f1d549cebde4c3a6d1067dd6ff69b25f24cb6014c882e"
+    },
+    {
+     "path": "legibility/config.json",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/legibility.config.json.enc",
+     "size": 521,
+     "sha256": "6256007a428762d8708c72a3c6a1cb48142a8d4183fd9165deb414b9908a2167"
+    },
+    {
+     "path": "legibility/legibility.safetensors",
+     "url": "https://github.com/iuzn/penline-models/releases/download/v7.6/legibility.legibility.safetensors.enc",
+     "size": 2555352,
+     "sha256": "af794537d3c411842ad328084cdd5a0d1d4da0696d497a005379f4978e20e34f"
+    }
+   ]
+  }
+ ]
+}
